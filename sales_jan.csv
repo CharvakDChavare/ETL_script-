@@ -1,0 +1,8 @@
+order_id,customer_name,product,quantity,unit_price,date,region
+1001,Alice Johnson,Laptop,1,999.99,03-01-2024,North
+1002,Bob Smith,Mouse,2,29.99,07-01-2024,South
+1003,Carol White,Keyboard,1,79.99,10-01-2024,East
+1004,David Brown,Monitor,1,349.99,15-01-2024,West
+1005,Eve Davis,Laptop,2,999.99,20-01-2024,North
+1006,Frank Miller,Headphones,3,59.99,22-01-2024,South
+1007,Grace Lee,Webcam,1,89.99,28-01-2024,East
