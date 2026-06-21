@@ -1,0 +1,9 @@
+order_id,customer_name,product,quantity,unit_price,date,region
+2001,Hannah Wilson,Keyboard,2,79.99,02-02-2024,West
+2002,Ivan Moore,Mouse,1,29.99,05-02-2024,North
+2003,Julia Taylor,Monitor,2,349.99,08-02-2024,South
+2004,Kevin Anderson,Laptop,1,999.99,14-02-2024,East
+2005,Laura Thomas,Webcam,2,89.99,18-02-2024,West
+2006,Mike Jackson,Headphones,1,59.99,21-02-2024,North
+2007,Nancy Harris,Mouse,4,29.99,26-02-2024,South
+2008,,Laptop,1,999.99,27-02-2024,East

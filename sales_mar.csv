@@ -1,0 +1,10 @@
+order_id,customer_name,product,quantity,unit_price,date,region
+3001,Oscar Martinez,Headphones,2,59.99,01-03-2024,West
+3002,Paula Robinson,Keyboard,1,79.99,05-03-2024,North
+3003,Quinn Clark,Laptop,3,999.99,09-03-2024,South
+3004,Rachel Rodriguez,Monitor,1,349.99,13-03-2024,East
+3005,Sam Lewis,Mouse,5,29.99,17-03-2024,West
+3006,Tina Lee,Webcam,1,89.99,21-03-2024,North
+3007,Uma Walker,Keyboard,2,79.99,25-03-2024,South
+3008,Victor Hall,Laptop,1,999.99,30-03-2024,East
+3009,Wendy Allen,-1,1,49.99,31-03-2024,North
